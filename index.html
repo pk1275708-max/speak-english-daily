@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123b35"><meta name="description" content="Hindi support ke saath daily English speaking practice.">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<title>Speak English Daily</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+ <div class="brand"><div class="logo">S</div><div><b>Speak English Daily</b><small>Learn • Speak • Improve</small></div></div>
+ <button id="installBtn" class="install hidden">Install App</button>
+</header>
+<main>
+ <section class="hero">
+  <p class="eyebrow">YOUR DAILY ENGLISH COACH</p>
+  <h1>रोज़ थोड़ा बोलिए,<br><span>English बेहतर बनाइए।</span></h1>
+  <p>एक बार में एक सवाल। जवाब दीजिए, बोलकर अभ्यास कीजिए और धीरे-धीरे आत्मविश्वास बढ़ाइए।</p>
+  <div class="stats"><div><strong id="streak">0</strong><small>Practice days</small></div><div><strong id="done">0</strong><small>Answers tried</small></div><div><strong id="level">Beginner</strong><small>Your level</small></div></div>
+ </section>
+ <nav class="tabs"><button class="tab active" data-tab="practice">Practice</button><button class="tab" data-tab="vocab">Vocabulary</button><button class="tab" data-tab="grammar">Grammar</button><button class="tab" data-tab="progress">Progress</button></nav>
+ <section id="practice" class="panel active">
+  <div class="section-head"><div><p class="eyebrow">SPEAKING SESSION</p><h2>आज का सवाल</h2></div><span class="pill" id="qCount">Question 1</span></div>
+  <article class="question-card">
+   <div class="qtop"><span class="tag">BEGINNER</span><span id="topic">Daily routine</span></div>
+   <h3 id="question">What do you do every morning after waking up?</h3>
+   <p class="hindi" id="translation">सुबह उठने के बाद आप क्या करते हैं?</p>
+   <button class="listen" id="listenQ">🔊 सुनें (Listen)</button>
+   <div class="example"><b>Example answer</b><p id="example">I wake up at 6 AM and then I exercise.</p><button class="listen" id="listenEx">🔊 Example सुनें</button></div>
+  </article>
+  <label class="field-label" for="answer">Your answer (अपना जवाब English में लिखें)</label>
+  <textarea id="answer" rows="4" placeholder="Write your answer here..."></textarea>
+  <div class="actions"><button class="secondary" id="micBtn">🎙️ बोलकर जवाब दें</button><button class="primary" id="checkBtn">Check my answer</button></div>
+  <p id="micStatus" class="hint" aria-live="polite">आप लिख सकते हैं या microphone से बोल सकते हैं।</p>
+  <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+  <div class="actions nextrow"><button class="secondary" id="copyBtn">ChatGPT से सुधार करवाएँ</button><button class="primary" id="nextBtn" disabled>Next question →</button></div>
+  <p class="hint">नोट: इस ऐप में basic self-check है। Detailed grammar correction के लिए “ChatGPT से सुधार करवाएँ” दबाकर prompt कॉपी करें और ChatGPT में भेजें।</p>
+ </section>
+ <section id="vocab" class="panel">
+  <p class="eyebrow">DAILY WORDS</p><h2>आज के 10 शब्द</h2><p class="muted">शब्द पर टैप करके pronunciation सुनें।</p><div id="words" class="word-grid"></div>
+ </section>
+ <section id="grammar" class="panel">
+  <p class="eyebrow">GRAMMAR BASICS</p><h2>आज का Grammar Lesson</h2>
+  <article class="lesson"><h3>Simple Present Tense</h3><p>रोज़ होने वाले काम या आदत बताने के लिए इसका उपयोग करते हैं।</p><div class="formula">I / You / We / They + verb</div><p><b>Example:</b> I play cricket every day.</p><div class="formula">He / She / It + verb + s/es</div><p><b>Example:</b> He plays cricket every day.</p><p class="hindi">ध्यान दें: He, She, It के साथ सामान्यतः verb में s/es लगता है।</p></article>
+  <div class="mini-quiz"><h3>Quick practice</h3><p>Choose the correct sentence:</p><button class="choice" data-correct="false">A. He play cricket every day.</button><button class="choice" data-correct="true">B. He plays cricket every day.</button><p id="quizFeedback" class="hint"></p></div>
+ </section>
+ <section id="progress" class="panel">
+  <p class="eyebrow">YOUR JOURNEY</p><h2>आपकी Progress</h2><div class="progress-card"><strong id="progressDone">0</strong><span>Answers attempted</span></div><div class="progress-card"><strong id="progressStreak">0</strong><span>Days practiced</span></div><button class="secondary" id="resetBtn">Reset progress</button>
+ </section>
+</main>
+<footer>Made for daily English practice · Keep speaking, keep improving.</footer>
+<script src="app.js"></script>
+</body></html>
