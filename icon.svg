@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="110" fill="#123b35"/><circle cx="256" cy="256" r="160" fill="#b8f36b"/><text x="256" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="260" font-weight="bold" fill="#123b35">S</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="110" fill="#123b35"/>
+
+  <!-- Green Circle -->
+  <circle cx="256" cy="256" r="190" fill="#b8f36b"/>
+
+  <!-- Letter P -->
+  <text
+    x="256"
+    y="365"
+    text-anchor="middle"
+    font-family="Arial,sans-serif"
+    font-size="310"
+    font-weight="bold"
+    fill="#123b35">P</text>
+
+  <!-- Graduation Cap -->
+  <path
+    d="M145 145 L256 95 L367 145 L256 195 Z"
+    fill="#123b35"/>
+
+  <path
+    d="M185 163 L185 190 Q256 225 327 190 L327 163"
+    fill="#123b35"/>
+
+  <!-- Tassel -->
+  <path
+    d="M367 145 L367 195"
+    stroke="#123b35"
+    stroke-width="9"
+    fill="none"/>
+
+  <circle cx="367" cy="200" r="8" fill="#123b35"/>
+</svg>
